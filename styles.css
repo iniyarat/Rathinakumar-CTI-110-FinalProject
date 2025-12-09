@@ -1,0 +1,43 @@
+body {
+    font-family: "League Spartan", sans-serif;
+    /*how to make the flowly lines in the background*/
+    background-color: white;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    color: hsl(300, 43%, 22%);
+}
+
+.container {
+  max-width: 1100px;
+}
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 60px;
+}
+
+.top-left {
+  max-width: 420px;
+}
+
+.top-left h1 {
+  font-size: 48px;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+
+.top-left p {
+  color: hsl(303, 10%, 53%);
+  line-height: 1.4;
+}
+
+.rating-boxes {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
